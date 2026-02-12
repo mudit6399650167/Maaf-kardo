@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For My Yannuu 💌</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffd6e8, #ffe6f0);
+  overflow-x: hidden;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.8rem;
+  color: #ff4d88;
+  margin-top: 30px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.message {
+  text-align: center;
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 20px auto;
+  color: #444;
+  line-height: 1.6;
+  white-space: pre-line;
+  border-right: 3px solid #ff4d88;
+  overflow: hidden;
+  animation: typing 4s steps(60), blink .8s infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  50% { border-color: transparent }
+}
+
+.grid {
+  column-count: 3;
+  column-gap: 15px;
+  padding: 20px;
+}
+
+.grid img {
+  width: 100%;
+  margin-bottom: 15px;
+  border-radius: 15px;
+  transition: 0.3s;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.grid img:hover {
+  transform: scale(1.05);
+}
+
+.sparkle {
+  position: fixed;
+  font-size: 18px;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+button {
+  display: block;
+  margin: 30px auto;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #ff4d88;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff1e70;
+  transform: scale(1.1);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Sorry Yannuu 🥺💖</h1>
+
+<div class="message">
+Yannuu...  
+Mujhse galti ho gayi 😔  
+</div>
+
+<button onclick="forgive()">Click if you forgive me 💕</button>
+
+<div class="grid">
+  <img src="photo1.jpg">
+  <img src="photo2.jpg">
+  <img src="photo3.jpg">
+  <img src="photo4.jpg">
+  <img src="photo5.jpg">
+  <img src="photo6.jpg">
+</div>
+
+<script>
+function forgive() {
+  alert("YAYYY 😭💖 I love you forever Yannuuuu 💕✨");
+}
+
+function createSparkle() {
+  const sparkle = document.createElement("div");
+  sparkle.classList.add("sparkle");
+  sparkle.innerHTML = "✨";
+  sparkle.style.left = Math.random() * 100 + "vw";
+  sparkle.style.fontSize = Math.random() * 10 + 15 + "px";
+  sparkle.style.animationDuration = Math.random() * 3 + 4 + "s";
+  document.body.appendChild(sparkle);
+
+  setTimeout(() => {
+    sparkle.remove();
+  }, 6000);
+}
+
+setInterval(createSparkle, 400);
+</script>
+
+</body>
+</html>
